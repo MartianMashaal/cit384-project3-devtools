@@ -30,6 +30,8 @@ Captured: [line-of-code breakpoint and Scope](screenshots/breakpoint-scope.png).
 
 Captured: [Watch inspection while paused](screenshots/watch-expression.png), showing typeof amount = "string" alongside Scope values at the breakpoint. The paused Console evaluation and applying the fix remain.
 
+Captured: [Console evaluation while paused](screenshots/paused-console.png). currentWeight + Number(amount) evaluates to 15, with Watch and Scope visible. Applying the correction and verifying the resulting page still need evidence.
+
 ## Debugging captures
 
 10. **Reproduce:** Open `bug.html`, refresh, and click **Add weight** with the input set to 3. The wrong result is `12 + 3 = 123 lb`.
