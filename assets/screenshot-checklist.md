@@ -8,6 +8,8 @@ Captured: [all six console logging examples](screenshots/console-messages.png). 
 
 Captured: [browser diagnostics](screenshots/browser-diagnostics.png), showing the actual 404 response, uncaught TypeError, and 1000 ms click-handler violation.
 
+Captured: log-level filters for [Info](screenshots/filter-info.png), [Warnings](screenshots/filter-warnings.png), and [Errors](screenshots/filter-errors.png). Each screenshot shows the active level and its filtered output.
+
 ## Console captures
 
 1. **Logging methods:** Click **Log messages**. Capture the info, warning, error, table, expanded group, and green styled message. More than one image is fine if they do not fit.
