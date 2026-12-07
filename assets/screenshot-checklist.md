@@ -26,6 +26,8 @@ Captured: [message-source filtering](screenshots/filter-source.png) with url:dev
 8. **Message source:** Enter `url:devtools.js` in the Filter box to isolate messages from that script.
 9. **User messages:** Select the sidebar's **User messages** category. The browser-generated diagnostics should be excluded.
 
+Captured: [line-of-code breakpoint and Scope](screenshots/breakpoint-scope.png). Execution is paused at line 6 of weight-bug.js with currentWeight = 12, amount = "3", and newWeight = "123". Watch expressions, the paused Console evaluation, and applying the fix still need evidence.
+
 ## Debugging captures
 
 10. **Reproduce:** Open `bug.html`, refresh, and click **Add weight** with the input set to 3. The wrong result is `12 + 3 = 123 lb`.
