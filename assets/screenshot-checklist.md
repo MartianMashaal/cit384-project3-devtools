@@ -4,6 +4,8 @@ The code is ready to demonstrate. The required Chrome DevTools screenshots still
 
 Open the live project in desktop Chrome. Open DevTools with Ctrl+Shift+J on Windows or Command+Option+J on macOS. Keep the Console open while using the practice buttons.
 
+Captured: [all six console logging examples](screenshots/console-messages.png). This screenshot is saved for the final PDF; the remaining captures are listed below.
+
 ## Console captures
 
 1. **Logging methods:** Click **Log messages**. Capture the info, warning, error, table, expanded group, and green styled message. More than one image is fine if they do not fit.
