@@ -10,6 +10,8 @@ Captured: [browser diagnostics](screenshots/browser-diagnostics.png), showing th
 
 Captured: log-level filters for [Info](screenshots/filter-info.png), [Warnings](screenshots/filter-warnings.png), and [Errors](screenshots/filter-errors.png). Each screenshot shows the active level and its filtered output.
 
+Captured: [text filtering](screenshots/filter-text.png) with PET WARNING and [regular-expression filtering](screenshots/filter-regex.png) with /PET (INFO|WARNING)/. The visible ReferenceError is from an unrelated expression entered at the Console prompt, not the project script.
+
 ## Console captures
 
 1. **Logging methods:** Click **Log messages**. Capture the info, warning, error, table, expanded group, and green styled message. More than one image is fine if they do not fit.
