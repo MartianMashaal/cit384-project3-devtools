@@ -6,16 +6,20 @@ This is a separate copy of [Project 2](https://github.com/MartianMashaal/cit384-
 
 - [Live project (fixed version)](https://martianmashaal.github.io/cit384-project3-devtools/)
 - [Intentional bug version](https://martianmashaal.github.io/cit384-project3-devtools/bug.html)
-- [PDF documentation draft](assets/devtools-report-draft.pdf)
-- [Required screenshot checklist](assets/screenshot-checklist.md)
-
-**Status:** Code and webpage checks are complete. The PDF is a draft until the required Console and Sources screenshots are added. It is not ready for final submission yet.
+- [PDF documentation](assets/devtools-report.pdf)
+- [Screenshot index](assets/screenshot-checklist.md)
 
 ## Practice controls
 
-The original GigaPet buttons still work. The added section has buttons for the console methods, a missing-file request, a TypeError, and a deliberately slow click handler. These errors are intentional and run only when their buttons are clicked. Enable Verbose in Chrome's Console to look for the performance violation.
+The original GigaPet buttons still work. The added section has buttons for the console methods, a missing-file request, a TypeError, and a deliberately slow click handler. These errors run only when their buttons are clicked. Enable Verbose in Chrome's Console to see the performance violation.
 
-The weight calculator demonstrates an input conversion bug: `12 + "3"` produces `"123"`. The fixed version uses `Number(amount)` and produces `15`. `bug.html` preserves the incorrect version so the same problem can be reproduced for the breakpoint exercise.
+The weight calculator demonstrates an input conversion bug: `12 + "3"` produces `"123"`. The fixed version uses `Number(amount)` and produces `15`. `bug.html` preserves the incorrect version for the breakpoint exercise.
+
+## Debugging example
+
+Open `bug.html` and add 3 to the starting weight of 12 to reproduce the wrong result. In Sources, set a breakpoint on line 6 of `weight-bug.js`, reset the weight, and click Add weight again. Scope shows `amount` as `"3"` and `newWeight` as `"123"`. The Watch expression `typeof amount` returns `"string"`, while `currentWeight + Number(amount)` evaluates to `15` in the paused Console.
+
+The correction is saved in `weight-demo.js`. Open the fixed page and add 3 to verify `12 + 3 = 15 lb`. The PDF includes labeled screenshots of the logging methods, browser diagnostics, filters, breakpoint, variable inspection, and corrected result.
 
 ## Files
 
@@ -25,10 +29,10 @@ The weight calculator demonstrates an input conversion bug: `12 + "3"` produces 
 - `devtools.js`: console messages and intentional browser errors
 - `weight-bug.js`: original faulty calculation
 - `weight-demo.js`: corrected calculation
-- `style.css`, `images/`, and `vendor/`: page styling and original game assets
+- `style.css`, `images/`, and `vendor/`: styling and original game assets
 - `assets/`: documentation and screenshots
 
-Use the live site or VS Code Live Server. The 404 example needs an HTTP server, so opening the HTML as a local file is not sufficient for that demonstration.
+Use the live site or VS Code Live Server. The 404 example needs an HTTP server, so opening the HTML as a local file is not sufficient.
 
 ## References
 
