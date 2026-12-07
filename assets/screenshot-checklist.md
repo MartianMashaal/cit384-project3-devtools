@@ -12,6 +12,8 @@ Captured: log-level filters for [Info](screenshots/filter-info.png), [Warnings](
 
 Captured: [text filtering](screenshots/filter-text.png) with PET WARNING and [regular-expression filtering](screenshots/filter-regex.png) with /PET (INFO|WARNING)/. The visible ReferenceError is from an unrelated expression entered at the Console prompt, not the project script.
 
+Captured: [message-source filtering](screenshots/filter-source.png) with url:devtools.js and [User messages](screenshots/filter-user-messages.png) selected in the Console sidebar. All required Console evidence is now collected; the Sources workflow captures remain.
+
 ## Console captures
 
 1. **Logging methods:** Click **Log messages**. Capture the info, warning, error, table, expanded group, and green styled message. More than one image is fine if they do not fit.
@@ -21,7 +23,7 @@ Captured: [text filtering](screenshots/filter-text.png) with PET WARNING and [re
 5. **Errors only:** Leave only Errors checked.
 6. **Text:** Restore all levels and enter `PET WARNING` in Filter.
 7. **Regular expression:** Replace the filter with `/PET (INFO|WARNING)/`.
-8. **Message source:** Clear the filter, open the Console sidebar, expand the message list, and select `devtools.js`.
+8. **Message source:** Enter `url:devtools.js` in the Filter box to isolate messages from that script.
 9. **User messages:** Select the sidebar's **User messages** category. The browser-generated diagnostics should be excluded.
 
 ## Debugging captures
